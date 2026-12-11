@@ -38,7 +38,7 @@
 
 | Name | Description | Loader | MC Version | Link |
 | :--- | :--- | :---: | :---: | :--- |
-| **[No mods yet]** | Add a 1-line summary of features or mechanics. | `Fabric` | `1.21+` | [Download here https://gofile.io/d/kmcce02V](#) |
+| **[No mods yet]** | Add a 1-line summary of features or mechanics. | `Fabric` | `1.21+` | [Download here](#) |
 
 ---
 
@@ -54,7 +54,7 @@
 
 | Name | Style & Resolution | Extra Requirements | MC Version | Link |
 | :--- | :--- | :--- | :---: | :--- |
-| **[Creator pack]** | `16x` / `32x` — describe textures, GUI, or models. | None | `1.21+` | [Download](#) |
+| **[Creator pack]** | `16x` / `32x` — describe textures, GUI, or models. | None | `1.21+` | [ https://gofile.io/d/kmcce02V ](#) |
 
 ---
 
