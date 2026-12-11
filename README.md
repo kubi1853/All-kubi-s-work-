@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <h1>✨ [Your Name / Studio Name]'s Minecraft Hub ✨</h1>
+  <h1>✨ [Kubi/poligon off]'s Minecraft Hub ✨</h1>
   <p>A curated collection of my custom Mods, Modpacks, and Resource Packs.</p>
 
   <p>
