@@ -38,7 +38,7 @@
 
 | Name | Description | Loader | MC Version | Link |
 | :--- | :--- | :---: | :---: | :--- |
-| **[Your Mod Name]** | Add a 1-line summary of features or mechanics. | `Fabric` | `1.21+` | [Download](#) |
+| **[No mods yet]** | Add a 1-line summary of features or mechanics. | `Fabric` | `1.21+` | [Download](#) |
 
 ---
 
