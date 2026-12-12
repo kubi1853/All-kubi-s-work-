@@ -54,7 +54,7 @@
 
 | Name | Style & Resolution | Extra Requirements | MC Version | Link |
 | :--- | :--- | :--- | :---: | :--- |
-| **Kubi's Resource Pack** | Custom textures, UI, and visual tweaks. | None | `1.21+` | [Download (Gofile)](https://gofile.io/d/kmcce02V) |
+| **Creator pack** | Custom textures, UI, and visual tweaks. | None | `1.21+` | [Download (Gofile)](https://gofile.io/d/kmcce02V) |
 
 ---
 
