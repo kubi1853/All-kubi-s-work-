@@ -17,6 +17,7 @@
     <a href="#-mods">Mods</a> •
     <a href="#-modpacks">Modpacks</a> •
     <a href="#-resource-packs">Resource Packs</a> •
+    <a href="#-oneconfig-overrides--audio">OneConfig</a> •
     <a href="#-install-guide">Install Guide</a>
   </p>
 
@@ -31,6 +32,7 @@
 | **Mods** | `0` | Fabric / Forge / NeoForge | `1.20.1`, `1.21+` |
 | **Modpacks** | `0` | Fabric / Forge / NeoForge | `1.20.1`, `1.21+` |
 | **Resource Packs** | `1` | Client-side (OptiFine / Iris / CIT optional) | `1.20.1`, `1.21+` |
+| **OneConfig Overrides** | `1 set` | OneConfig (`overrides/oneconfig/`) | `1.20.1`, `1.21+` |
 
 ---
 
@@ -55,6 +57,20 @@
 | Name | Style & Resolution | Extra Requirements | MC Version | Link |
 | :--- | :--- | :--- | :---: | :--- |
 | **Creator pack** | Custom textures, UI, and visual tweaks. | None | `1.21+` | [Download (Gofile)](https://gofile.io/d/kmcce02V) |
+
+---
+
+## 🎛️ OneConfig Overrides & Audio
+
+Included **OneConfig** configuration files and custom audio assets under `overrides/oneconfig/`:
+
+| Path | Type | Purpose / Notes |
+| :--- | :--- | :--- |
+| `overrides/oneconfig/keybind-conflicts.json` | Config | Keybind conflict configuration |
+| `overrides/oneconfig/profiles.json` | Config | OneConfig profile settings *(listed as `profiles.jsone` in raw dump)* |
+| `overrides/oneconfig/sounds/pack.mcmeta` | Metadata | Sound/resource pack metadata |
+| `overrides/oneconfig/sounds/assets/oneconfig/sounds/ui/pad_loop.ogg` | Audio (`.ogg`) | UI loop sound asset |
+| `overrides/oneconfig/sounds/assets/oneconfig/sounds/ambient/lullaby.ogg` | Audio (`.ogg`) | Ambient sound asset |
 
 ---
 
@@ -89,11 +105,21 @@
 
 </details>
 
+<details>
+<summary><b>How to install OneConfig Overrides</b></summary>
+<br>
+
+1. Make sure **OneConfig** is installed for your modpack/instance.
+2. Copy the `overrides/oneconfig` folder into your instance's `overrides` (or profile) directory.
+3. Launch Minecraft and verify your OneConfig profiles, keybinds, and audio assets.
+
+</details>
+
 ---
 
 ## 🐛 Issues & Contributions
-* Report bugs or suggest updates in [Issues](https://github.com/kubi1853/All-kubi-s-work-/issues).
-* Check [Releases](https://github.com/kubi1853/All-kubi-s-work-/releases) for packaged builds and changelogs.
+- Report bugs or suggest updates in [Issues](https://github.com/kubi1853/All-kubi-s-work-/issues).
+- Check [Releases](https://github.com/kubi1853/All-kubi-s-work-/releases) for packaged builds and changelogs.
 
 <div align="center">
   <sub>Maintained by <b>kubi1853</b> • <a href="https://github.com/kubi1853/All-kubi-s-work-">All-kubi-s-work-</a></sub>
