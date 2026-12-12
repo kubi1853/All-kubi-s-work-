@@ -48,7 +48,7 @@
 
 | Name | Focus / Theme | Mod Count | MC Version | Link |
 | :--- | :--- | :---: | :---: | :--- |
-| **[Your Modpack Name]** | Add a 1-line summary of gameplay, quests, or theme. | `~100` | `1.20.1` | [Download (Gofile)](https://gofile.io/d/a3c1d006-b3ee-436b-b70a-0a077b309856) |
+| **[Your Modpack Name]** | Add a 1-line summary of gameplay, quests, or theme. | `~100` | `1.20.1` | [Download (Gofile)](https://gofile.io/d/dl6YY5uD) |
 
 ---
 
