@@ -30,7 +30,7 @@
 | Category | Count | Supported Loaders | Primary MC Versions |
 | :--- | :---: | :--- | :--- |
 | **Mods** | `0` | Fabric / Forge / NeoForge | `1.20.1`, `1.21+` |
-| **Modpacks** | `0` | Fabric / Forge / NeoForge | `1.20.1`, `1.21+` |
+| **Modpacks** | `1` | Fabric / Forge / NeoForge | `1.20.1`, `1.21+` |
 | **Resource Packs** | `1` | Client-side (OptiFine / Iris / CIT optional) | `1.20.1`, `1.21+` |
 | **OneConfig Overrides** | `1 set` | OneConfig (`overrides/oneconfig/`) | `1.20.1`, `1.21+` |
 
@@ -48,7 +48,7 @@
 
 | Name | Focus / Theme | Mod Count | MC Version | Link |
 | :--- | :--- | :---: | :---: | :--- |
-| **[Your Modpack Name]** | Add a 1-line summary of gameplay, quests, or theme. | `~100` | `1.20.1` | [Download](#) |
+| **[Your Modpack Name]** | Add a 1-line summary of gameplay, quests, or theme. | `~100` | `1.20.1` | [Download (Gofile)](https://gofile.io/d/a3c1d006-b3ee-436b-b70a-0a077b309856) |
 
 ---
 
